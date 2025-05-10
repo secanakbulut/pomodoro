@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pomodoro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>pomodoro</h1>
+      <button id="settingsBtn" class="ghost" aria-label="settings">settings</button>
+    </header>
+
+    <section class="timer-wrap">
+      <svg class="ring" viewBox="0 0 220 220" aria-hidden="true">
+        <circle class="ring-bg" cx="110" cy="110" r="100"></circle>
+        <circle id="ringProgress" class="ring-fg" cx="110" cy="110" r="100"></circle>
+      </svg>
+      <div class="timer-text">
+        <div id="phaseLabel" class="phase">work</div>
+        <div id="timeDisplay" class="time">25:00</div>
+        <div id="cycleInfo" class="cycle">cycle 1</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="startBtn" class="primary">start</button>
+      <button id="pauseBtn" class="primary" disabled>pause</button>
+      <button id="resetBtn" class="ghost">reset</button>
+    </section>
+  </main>
+
+  <div id="settingsDialog" class="dialog hidden" role="dialog" aria-modal="true">
+    <div class="dialog-card">
+      <h3>settings</h3>
+      <label>work minutes
+        <input id="workMin" type="number" min="1" max="180" value="25" />
+      </label>
+      <label>break minutes
+        <input id="breakMin" type="number" min="1" max="60" value="5" />
+      </label>
+      <div class="dialog-actions">
+        <button id="closeSettings" class="primary">save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

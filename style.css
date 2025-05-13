@@ -5,6 +5,7 @@
   --muted: #8d8d99;
   --accent: #e76f51;
   --accent-soft: #f4a261;
+  --break: #2a9d8f;
   --ring-bg: #2e2e3a;
   --border: #2f2f3b;
 }
@@ -91,8 +92,10 @@ button.ghost:hover { background: var(--panel); }
   stroke-linecap: round;
   stroke-dasharray: 628.318;
   stroke-dashoffset: 0;
-  transition: stroke-dashoffset 0.4s linear;
+  transition: stroke-dashoffset 0.4s linear, stroke 0.3s;
 }
+
+.ring-fg.break { stroke: var(--break); }
 
 .timer-text {
   position: absolute;
@@ -167,6 +170,13 @@ button.ghost:hover { background: var(--panel); }
   border-radius: 6px;
   padding: 8px 10px;
   font: inherit;
+}
+
+.dialog-card label.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
 }
 
 .dialog-actions {

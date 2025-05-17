@@ -29,6 +29,47 @@
       <button id="startBtn" class="primary">start</button>
       <button id="pauseBtn" class="primary" disabled>pause</button>
       <button id="resetBtn" class="ghost">reset</button>
+      <button id="interruptBtn" class="ghost" title="log an interruption">interruption</button>
+    </section>
+
+    <section class="stats">
+      <h2>stats</h2>
+      <div class="stat-grid">
+        <div class="stat">
+          <div class="stat-num" id="todayPoms">0</div>
+          <div class="stat-label">pomodoros today</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" id="weekPoms">0</div>
+          <div class="stat-label">this week</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" id="totalPoms">0</div>
+          <div class="stat-label">all time</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" id="streak">0</div>
+          <div class="stat-label">day streak</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" id="todayMin">0</div>
+          <div class="stat-label">focus min today</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" id="weekMin">0</div>
+          <div class="stat-label">focus min this week</div>
+        </div>
+        <div class="stat wide">
+          <div class="stat-num" id="ratio">--</div>
+          <div class="stat-label">productivity ratio</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info">
+      <h3>how the ratio is calculated</h3>
+      <p class="formula">ratio = focused / (focused + breaks + interruptions)</p>
+      <p class="note">streak counts back from today through dates with at least one finished pomodoro until it hits a missed day.</p>
     </section>
   </main>
 
@@ -46,6 +87,7 @@
         chime when phase ends
       </label>
       <div class="dialog-actions">
+        <button id="resetStatsBtn" class="ghost">reset all stats</button>
         <button id="closeSettings" class="primary">save</button>
       </div>
     </div>

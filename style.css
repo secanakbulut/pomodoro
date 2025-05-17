@@ -130,6 +130,60 @@ button.ghost:hover { background: var(--panel); }
   margin-bottom: 36px;
 }
 
+.stats h2, .info h3 {
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  margin: 0 0 14px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.stat {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.stat.wide { grid-column: span 3; }
+
+.stat-num {
+  font-size: 26px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-label {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.info {
+  margin-top: 32px;
+  padding: 16px 18px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.formula {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 14px;
+  background: #1a1a22;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  margin: 0 0 10px;
+}
+
+.note { color: var(--muted); font-size: 13px; margin: 0; }
+
 .dialog {
   position: fixed;
   inset: 0;
@@ -181,12 +235,14 @@ button.ghost:hover { background: var(--panel); }
 
 .dialog-actions {
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
   gap: 10px;
   margin-top: 6px;
 }
 
 @media (max-width: 540px) {
+  .stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .stat.wide { grid-column: span 2; }
   .timer-wrap { width: 280px; height: 280px; }
   .time { font-size: 54px; }
 }

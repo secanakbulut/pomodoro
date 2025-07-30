@@ -246,3 +246,8 @@ button.ghost:hover { background: var(--panel); }
   .timer-wrap { width: 280px; height: 280px; }
   .time { font-size: 54px; }
 }
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

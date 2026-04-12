@@ -1,5 +1,7 @@
 # pomodoro
 
+![](docs/screenshot.png)
+
 a small pomodoro timer i built one weekend because the browser tabs i was using kept getting closed by accident. it does the usual 25/5 cycle, but also keeps a little stats panel so i can see if i actually focused this week or just told myself i did.
 
 ## what it does
